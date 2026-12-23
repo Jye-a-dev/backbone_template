@@ -1,0 +1,64 @@
+{
+  "name": "backbone_template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modernized Backbone.js + TypeScript + Vite + Tailwind CSS v4 template (maintenance / strangler-fig ready)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{ts,js,mjs}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{html,css,json,md}": [
+      "prettier --write"
+    ]
+  },
+  "keywords": [
+    "backbone",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "mvc",
+    "strangler-fig"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "backbone": "^1.6.1",
+    "clsx": "^2.1.1",
+    "jquery": "^4.1.0",
+    "lucide-static": "^1.96.0",
+    "tailwind-merge": "^3.7.3",
+    "underscore": "^1.13.9",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/backbone": "^1.4.23",
+    "@types/jquery": "^4.0.1",
+    "@types/node": "^26.6.12",
+    "@types/underscore": "^1.13.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.5"
+  }
+}
